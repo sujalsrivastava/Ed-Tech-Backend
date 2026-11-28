@@ -7,6 +7,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class EdTechApplication {
 
 	public static void main(String[] args) {
+		System.out.println(
+				"Cloudinary variable available: " +
+						(System.getenv("CLOUDINARY_CLOUD_NAME") != null)
+		);
 		SpringApplication.run(EdTechApplication.class, args);
 	}
 
